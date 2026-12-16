@@ -38,6 +38,11 @@ export class AppFont {
     this.unicodeAA = getUnicodeAA();
     const id = Number(this.id);
     this.font = await FontsProvider.getFontsDataById(id);
+    if (!this.font) {
+      // 削除・非公開になったフォントの ID はトップへ戻す
+      window.location.replace("/");
+      return;
+    }
     this.css = getCSS(
       this.font.name,
       this.font.size?.map((s) => s.type)
@@ -87,6 +92,9 @@ export class AppFont {
   }
 
   render() {
+    if (!this.font) {
+      return null;
+    }
     let css = this.genCode(this.css);
     const hcl: any = css[0];
     const code: any = css[1];
