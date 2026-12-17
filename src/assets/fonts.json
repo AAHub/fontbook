@@ -144,32 +144,6 @@
       ]
     },
     {
-      "id": 15,
-      "enable": true,
-      "name": "AA-PGothic-16px",
-      "author": "ぜりーさん",
-      "site_name": "AA_PGothic_legacy",
-      "site_url": "https://codeberg.org/foxkehfan2328/Saitamaar_Hasei/src/branch/main/AA_PGothic_legacy",
-      "size": [
-        { "type": "ttf", "size": 4260224 },
-        { "type": "otf", "size": 3028260 },
-        { "type": "woff2", "size": 314144 }
-      ]
-    },
-    {
-      "id": 16,
-      "enable": true,
-      "name": "AA-PGothic-12px",
-      "author": "ぜりーさん",
-      "site_name": "AA_PGothic_legacy",
-      "site_url": "https://codeberg.org/foxkehfan2328/Saitamaar_Hasei/src/branch/main/AA_PGothic_legacy",
-      "size": [
-        { "type": "ttf", "size": 3144836 },
-        { "type": "otf", "size": 1951436 },
-        { "type": "woff2", "size": 255588 }
-      ]
-    },
-    {
       "id": 17,
       "enable": true,
       "name": "Saitamaar-Shin",
